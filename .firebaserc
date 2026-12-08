@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "glimmerfall-shared"
+  },
+  "targets": {
+    "glimmerfall-shared": {
+      "hosting": {
+        "tactics": [
+          "glimmerfall-tactics"
+        ]
+      }
+    }
+  }
+}
